@@ -24,6 +24,7 @@ jobs:
         with:
           args: >
             -Dsonar.projectKey=oss-mysqepub_playwright_86cc2e54-54e3-498b-afce-985f274fb933
+            -Dsonar.exclusions=packages/playwright-core/src/server/android/driver/app/src/androidTest/java/**,utils/doclint/linting-code-snippets/java/**
 #            -Dsonar.projectName="Your Project Name"
       # If you wish to fail your job when the Quality Gate is red, uncomment the
       # following lines. This would typically be used to fail a deployment.
